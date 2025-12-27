@@ -8,7 +8,7 @@ const Footer = () => {
           
           <div>
             <img src={assets.logo} alt="logo" className='w-32 sm:w-44 '/>
-            <p className='max-w-[410px] mt-6'>lorem ewiojgeri riojerihpre ergnreoihre erohneroihtr erohjtiohjre  </p>
+            <p className='max-w-[410px] mt-6'>Write and upload your a blogs on spacific topic either self or with help of generative AI!!  </p>
           </div>
 
           <div className='flex flex-wrap justify-between w-full md:w-[45%] gap-5'>
